@@ -14,3 +14,8 @@
 * Als Benutzer möchte ich Standorte definieren können, um Kleidungsstücke denen zuzuweisen. 
 * Als Benutzer möchte ich den Standort meiner Kleidungsstücke mit einem Freund teilen, um sie einfacher zu sortieren.
 
+#UseCases
+[https://bscw.tbz.ch/bscw/bscw.cgi/21883871](UseCases) PDF UseCase auf BSCW
+
+##UseCase Diagramm
+![UseCase Diagramm](https://github.com/zperee/WardrobeMasters_Prototype/blob/master/Images_Wiki/Use_Case_Diagramm.PNG)
