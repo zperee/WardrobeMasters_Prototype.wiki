@@ -74,3 +74,5 @@ Wichtig bei dieser Organisation ist, dass die Leitung spezialisiert ist und es e
 ## Nachteile
 * Es können Koordinationsprobleme auftreten
 * Zudem werden viele Leitungskräfte benötigt, welche hohe Kosten verursachen
+
+Quelle: [kv-mindmap](http://www.kv-mindmap.ch/schule/organisation/organisation-52.htm)
