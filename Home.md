@@ -14,6 +14,7 @@ PDF Pflichtenheft auf BSCW
 
 [Umgang mit Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
 
+[Change Management](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Change-Management)
 ##Planning
 [UserCases](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) PDF UseCases auf BSCW
 
