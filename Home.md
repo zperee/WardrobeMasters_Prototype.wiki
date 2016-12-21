@@ -1,7 +1,7 @@
 #Welcome to the WardrobeMasters wiki!
 
 ##UserSotries 
-###Userstories ProdoctOwner
+###Userstories Product Owner (André Frey)
 
 [Projektauftrag zur Genehmigung](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
 PDF Projektantrag on BSCW
