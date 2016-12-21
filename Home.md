@@ -19,7 +19,7 @@ PDF Pflichtenheft auf BSCW
 [Strukturelle Planung der Organisation ](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Strukturelle-Planung-der-Organisation)
 
 ##Planning
-[Agiles Projekt Management](https://github.com/zperee/WardrobeMasters_Prototype/wiki/APM)
+[Agiles Projekt Management Artefakte](https://github.com/zperee/WardrobeMasters_Prototype/wiki/APM)
 
 [UserCases](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) PDF UseCases auf BSCW
 
