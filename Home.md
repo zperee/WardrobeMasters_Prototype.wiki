@@ -18,5 +18,7 @@ PDF Pflichtenheft auf BSCW
 ##Planning
 [UserCases](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) PDF UseCases auf BSCW
 
+[UserStories / UseCases](https://github.com/zperee/WardrobeMasters_Prototype/wiki/UserStories)
+
 
 
