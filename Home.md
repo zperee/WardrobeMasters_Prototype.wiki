@@ -1,13 +1,12 @@
 #Welcome to the WardrobeMasters wiki!
 
-##UserSotries 
-###Userstories Product Owner (André Frey)
+##Userstories Product Owner (André Frey)
 
 [Projektauftrag zur Genehmigung](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
-PDF Projektantrag on BSCW
+PDF Projektantrag auf BSCW
 
 [Projektziele werden definiert](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
-PDF Pflichtenheft on BSCW
+PDF Pflichtenheft auf BSCW
 
 [Umsetzung der Qualitätsicherung](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Qualit%C3%A4tsicherung)
 
@@ -15,6 +14,8 @@ PDF Pflichtenheft on BSCW
 
 [Umgang mit Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
 
+##Planning
+[UserCases](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) PDF UseCases auf BSCW
 
 
 
