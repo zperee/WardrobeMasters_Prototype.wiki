@@ -13,7 +13,7 @@ PDF Pflichtenheft on BSCW
 
 [Leitung im agilen Team](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Leitung-im-agilen-Team)
 
-[Umgang mit "Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
+[Umgang mit Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
 
 
 
