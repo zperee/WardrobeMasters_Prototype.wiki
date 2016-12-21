@@ -11,5 +11,5 @@ Retrospective 20.12.2016
 - Alles auf Word geschrieben und nicht auf GitHub.
 
 ### Aktionen
-* Alles docx Dateien auf GitHub Wiki umschreiben.
+* Alle docx Dateien auf GitHub Wiki umschreiben.
 
