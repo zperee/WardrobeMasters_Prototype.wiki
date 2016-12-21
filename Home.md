@@ -1,19 +1,19 @@
 #Welcome to the WardrobeMasters wiki!
 
 ##UserSotries 
-###Projektauftrag zur Genehmigung
-[PDF](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
-Projektantrag on BSCW
+###Userstories ProdoctOwner
 
-### Projektziele werden definiert
-[PDF](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
-Pflichtenheft on BSCW
+[Projektauftrag zur Genehmigung](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
+PDF Projektantrag on BSCW
 
-###Umsetzung der Qualitätsicherung
-[Wiki](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Qualit%C3%A4tsicherung)
+[Projektziele werden definiert](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
+PDF Pflichtenheft on BSCW
 
-###Leitung im agilen Team
-[Wiki](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Leitung-im-agilen-Team)
+[Umsetzung der Qualitätsicherung](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Qualit%C3%A4tsicherung)
+
+[Leitung im agilen Team](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Leitung-im-agilen-Team)
+
+[Umgang mit "Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
 
 
 
