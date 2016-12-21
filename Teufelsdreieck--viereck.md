@@ -14,7 +14,7 @@ Nun sind es nicht mehr drei Zielgrössen, sondern vier:
 
 Das Projekt soll einen Monat früher als geplant fertig werden. Das kann bedeuten, dass es teurer wird (Zielgröße Kosten), dass einige Bestandteile nicht umgesetzt werden können (Zielgröße Inhalt), oder dass die Erwartungen bezüglich der Zielgröße Qualität heruntergeschraubt werden müssen:
 
-![quadrat2](https://github.com/zperee/WardrobeMasters_Prototype/blob/master/Images_Wiki/quadrat2.png)
+![quadrat](https://github.com/zperee/WardrobeMasters_Prototype/blob/master/Images_Wiki/quadrat2.jpg)
 
 Das Ziel ist es, dass die Fläche des Quadrates immer gleich gross bleibt. Das heisst, eine Veränderung einer Zielgrösse führt also auch zu einer Veränderung von einer oder mehreren anderen Zielgrössen.
 Das Teufelsquadrat ist für folgende Dinge wichtig:
