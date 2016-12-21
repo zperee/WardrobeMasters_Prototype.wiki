@@ -15,7 +15,12 @@ PDF Pflichtenheft auf BSCW
 [Umgang mit Teufelsdreieck/-viereck](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Teufelsdreieck--viereck)
 
 [Change Management](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Change-Management)
+
+[Strukturelle Planung der Organisation ](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Strukturelle-Planung-der-Organisation)
+
 ##Planning
+[Agiles Projekt Management](https://github.com/zperee/WardrobeMasters_Prototype/wiki/APM)
+
 [UserCases](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) PDF UseCases auf BSCW
 
 [UserStories / UseCases](https://github.com/zperee/WardrobeMasters_Prototype/wiki/UserStories)
