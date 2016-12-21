@@ -1,0 +1,7 @@
+Der klassische Projektleiter gibt es in agilen Teams nicht mehr. Im allgemeinen "sterben" die Projektleiter in IT-Projekten immer mehr aus, da viele Firmen auf die agilen Methoden, wie zum Beispiel Scrum, wechseln. Das folgende Bild drückt dies eigentlich sehr gut aus.
+![Dinosaurier](http://images.computerwoche.de/images/computerwoche/bdb/1858395/738x415_f5f5f5.jpg)
+
+Die Frage wird oft gestellt: "Wo ist eigentlich der Projektleiter in Scrum-Teams?" Diese Frage lässt sich schnell beantworten. Diese Rolle gibt es im Scrum nicht. Er fühlt sich in der Rolle des Product Owners (PO) am wohlsten. In gewissen Projekten kann er sich auch mit der Rolle des Scrum Masters identifizieren. 
+Ein Projektleiter kümmert sich nicht nur um die Produktentwicklung, er kümmert sich auch um Budgetfragen, etc. Der Product Manager kümmert sich um das alleinige Produkt. Der "Projektleiter" ist also aus dem Scrum-Sichtfeld ein Stakeholder.
+
+Wenn man ein agiles Team leiten will, ist dies nicht immer einfach. Man muss die Kontrolle über die ausgeführten Arbeiten haben. Diese erhält man, indem man jeden Tag ein Daily-Scrum macht, indem jedes Mitglied kurz sagt, was es am letzten Tag gemacht hat, und was er machen wird. 
