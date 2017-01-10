@@ -13,3 +13,14 @@ Retrospective 20.12.2016
 ### Aktionen
 * Alle docx Dateien auf GitHub Wiki umschreiben.
 
+Retrospective 10.01.2017
+------------------
+### Positiv / Negativ
+- Probleme bei implementation
+- UserStory von Herr Frey fast alle abgeschlossen
+- Nicht immer verständliche UserStroies von Herr Frey
+- Alle haben Taiga immer nachgetragen
+
+### Aktionen
+* Implementation fertig
+* Alle UserStories beenden
