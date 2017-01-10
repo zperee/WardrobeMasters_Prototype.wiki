@@ -10,6 +10,8 @@ PDF Pflichtenheft auf BSCW
 
 [Klassische gegen Agile Methoden](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Klassische-gegen-Agile-Methoden)
 
+[Artefakte zur Auftragsplanung](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Artefakte-zur-Arbeitsplanung)
+
 [Umsetzung der Qualitätsicherung](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Qualit%C3%A4tsicherung)
 
 [Leitung im agilen Team](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Leitung-im-agilen-Team)
