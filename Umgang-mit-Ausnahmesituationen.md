@@ -1,6 +1,6 @@
 # Lifecycle
 
-![Diagramm](https://github.com/zperee/WardrobeMasters_Prototype/Images_Wiki/RFC Cycle.PNG)
+![Diagramm](https://github.com/zperee/WardrobeMasters_Prototype/blob/master/Images_Wiki/RFC%20Cycle.PNG)
 
 Anhand dieses Diagramms wird der «Lifecycle» dargestellt. 
 
