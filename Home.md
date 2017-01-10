@@ -8,6 +8,8 @@ PDF Projektantrag auf BSCW
 [Projektziele werden definiert](https://bscw.tbz.ch/bscw/bscw.cgi/21883871) 
 PDF Pflichtenheft auf BSCW
 
+[https://github.com/zperee/WardrobeMasters_Prototype/wiki/Klassische-gegen-Agile-Methoden](Klassische gegen Agile Methoden)
+
 [Umsetzung der Qualitätsicherung](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Qualit%C3%A4tsicherung)
 
 [Leitung im agilen Team](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Leitung-im-agilen-Team)
