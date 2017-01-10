@@ -18,6 +18,8 @@ PDF Pflichtenheft auf BSCW
 
 [Strukturelle Planung der Organisation ](https://github.com/zperee/WardrobeMasters_Prototype/wiki/Strukturelle-Planung-der-Organisation)
 
+[Umgang mit Ausnahmesituationen] (https://github.com/zperee/WardrobeMasters_Prototype/wiki/Umgang-mit-Ausnahmesituationen)
+
 ##Planning
 [Agiles Projekt Management Artefakte](https://github.com/zperee/WardrobeMasters_Prototype/wiki/APM)
 
