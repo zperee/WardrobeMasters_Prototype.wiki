@@ -43,7 +43,7 @@ Geeignet ist dieses Verfahren für Projekte mit einem hohen Innovationsgrad.
 
 
 ###Beispiel eines WBS
-![](https://de.wikipedia.org/wiki/Projektstrukturplan#/media/File:PSP_Umzug.jpg)
+![](https://upload.wikimedia.org/wikipedia/de/5/5e/PSP_Umzug.jpg)
 
 
 
@@ -60,4 +60,3 @@ Folgende CPM-Regeln sind zu beachten:
 8.	Jeder Vorgang darf nur einmal ablaufen, es dürfen keine Schleifen auftreten.
 
 
-![](https://www.google.ch/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjewL_OoLfRAhWGvRQKHUPoAeMQjRwIBw&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26cad%3Drja%26uact%3D8%26ved%3D0ahUKEwjewL_OoLfRAhWGvRQKHUPoAeMQjRwIBw%26url%3Dhttp%253A%252F%252Fwww.applitude.se%252Ftag%252Fplanning%252F%26psig%3DAFQjCNEwjicvnnGdUOk3vgP7ilu3j9C6Lw%26ust%3D1484126570653819&psig=AFQjCNEwjicvnnGdUOk3vgP7ilu3j9C6Lw&ust=1484126570653819)
