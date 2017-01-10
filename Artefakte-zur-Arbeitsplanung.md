@@ -43,8 +43,7 @@ Geeignet ist dieses Verfahren für Projekte mit einem hohen Innovationsgrad.
 
 
 ###Beispiel eines WBS
-![Beispiel eines WBS Diagramms](![](https://upload.wikimedia.org/wikipedia/de/5/5e/PSP_Umzug.jpg))
-
+![](https://upload.wikimedia.org/wikipedia/de/5/5e/PSP_Umzug.jpg)
 
 
 
@@ -59,4 +58,4 @@ Folgende CPM-Regeln sind zu beachten:
 7.	Kann ein Vorgang beginnen, bevor der Vorgänger vollständig abgeschlossen ist, so muss der Vorgänger unterteilt werden. Diese Regel erhöht nicht unbedingt die Klarheit des Netzplans.
 8.	Jeder Vorgang darf nur einmal ablaufen, es dürfen keine Schleifen auftreten.
 
-![Beispiel eines CPM Diagramms](![](http://www.applitude.se/images/criticalpathmethod.png))
+![](http://www.applitude.se/images/criticalpathmethod.png)
