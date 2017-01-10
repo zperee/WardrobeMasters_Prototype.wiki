@@ -59,4 +59,4 @@ Folgende CPM-Regeln sind zu beachten:
 7.	Kann ein Vorgang beginnen, bevor der Vorgänger vollständig abgeschlossen ist, so muss der Vorgänger unterteilt werden. Diese Regel erhöht nicht unbedingt die Klarheit des Netzplans.
 8.	Jeder Vorgang darf nur einmal ablaufen, es dürfen keine Schleifen auftreten.
 
-
+![](http://www.applitude.se/images/criticalpathmethod.png)
