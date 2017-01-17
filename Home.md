@@ -24,6 +24,8 @@ PDF Pflichtenheft auf BSCW
 
 [Umgang mit Ausnahmesituationen] (https://github.com/zperee/WardrobeMasters_Prototype/wiki/Umgang-mit-Ausnahmesituationen)
 
+[Aufgaben eines agilen Teams] (https://github.com/zperee/WardrobeMasters_Prototype/wiki/Aufgaben-eines-Agilen-Teams)
+
 ##Planning
 [Agiles Projekt Management Artefakte](https://github.com/zperee/WardrobeMasters_Prototype/wiki/APM)
 
